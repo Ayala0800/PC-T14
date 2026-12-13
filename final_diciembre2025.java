@@ -5,7 +5,7 @@ public class final_diciembre2025 {
     public static final char SEP = ' ';
     public static void main(String[] args) {
         char [][] Q = {
-            {' ','H','H','S',' ','S','O','O',' ','N','a','C','l',' ','N','a','C','l',' ','N','a','O','H',' '},
+            {' ','H','H','S',' ','S','O','O',' ','N','a','C','l',' ','N','a','O','H',' '},
             {' ','C','a','O','H','O','H',' ','C','a','C','O','O','O',' ',' ',' ',' ',' '},
             {' ','N','a','N','O','O','O',' ','S','O','O',' ','H','H','S',' ',' ',' ',' '},
             {' ','M','g','O',' ','N','H','H','H',' ','N','a','H','C','O','O','O',' ',' '}
@@ -49,7 +49,7 @@ public class final_diciembre2025 {
             }
         }
 
-        System.out.println("día con mayor eliminaciones: "+fila_con_mayor_cant);
+        System.out.println("día con mayor eliminaciones: "+(fila_con_mayor_cant+1));
         System.out.println("cantidad de eliminaciones en el dia: "+cantidad_mayor);
     }
 
@@ -104,7 +104,7 @@ public class final_diciembre2025 {
                 int tamanio_sec_F = finF - iniF + 1;
                 if(tamanio_sec_F == tamanio_sec_Q){
                     //verifico si son identicas.
-                    if(son_iguales(filaQ, filaF, iniQ, finQ, iniF, finF)){
+                    if(son_iguales(filaQ, filaF, iniQ, finQ, iniF)){
                         existe = true;
                     }
                 }
@@ -113,7 +113,7 @@ public class final_diciembre2025 {
         return existe;
     }
 
-    public static boolean son_iguales(char [] filaQ, char [] filaF, int iniQ, int finQ, int iniF, int finF){
+    public static boolean son_iguales(char [] filaQ, char [] filaF, int iniQ, int finQ, int iniF){
         boolean iguales = true;
 
         while(iniQ <= finQ && iguales){
